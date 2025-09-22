@@ -1,0 +1,17 @@
+# Pastikan semua file text pakai LF di repo
+* text=auto
+
+# Force beberapa file ke LF
+*.php text eol=lf
+*.blade.php text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Windows-only files boleh tetap CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
